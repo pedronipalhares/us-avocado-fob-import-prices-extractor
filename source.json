@@ -1,0 +1,50 @@
+{
+  "name": "US · Avocado FOB import prices",
+  "hosts": [
+    "api.census.gov",
+    "api.fas.usda.gov",
+    "marsapi.ams.usda.gov"
+  ],
+  "credentials": [
+    "AMS_API_KEY",
+    "USDA_API_KEY",
+    "USDA_GATS_API_KEY",
+    "US_CENSUS_API_KEY"
+  ],
+  "steps": [
+    {
+      "name": "us_avocado_fob_import_prices",
+      "args": [],
+      "env": {},
+      "credentials": [
+        "AMS_API_KEY",
+        "USDA_API_KEY",
+        "USDA_GATS_API_KEY",
+        "US_CENSUS_API_KEY"
+      ],
+      "outputs": {
+        "datasets": [
+          "US_AVOCADO_FOB_RAW.csv",
+          "US_AVOCADO_FOB_QUOTES.csv",
+          "US_AVOCADO_FOB_DAILY.csv",
+          "US_AVOCADO_IMPORTS_CONSUMPTION_DETAIL.csv",
+          "US_AVOCADO_IMPORT_PRICE_MONTHLY.csv",
+          "US_AVOCADO_PRICES_FISCAL_QUARTERLY.csv",
+          "US_AVOCADO_GATS_CROSSCHECK.csv",
+          "US_AVOCADO_PRICES_METADATA.json"
+        ],
+        "assets": []
+      },
+      "required": [
+        "US_AVOCADO_FOB_RAW.csv",
+        "US_AVOCADO_FOB_QUOTES.csv",
+        "US_AVOCADO_FOB_DAILY.csv",
+        "US_AVOCADO_IMPORTS_CONSUMPTION_DETAIL.csv",
+        "US_AVOCADO_IMPORT_PRICE_MONTHLY.csv",
+        "US_AVOCADO_PRICES_FISCAL_QUARTERLY.csv",
+        "US_AVOCADO_GATS_CROSSCHECK.csv",
+        "US_AVOCADO_PRICES_METADATA.json"
+      ]
+    }
+  ]
+}
